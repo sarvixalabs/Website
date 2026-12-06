@@ -10,15 +10,6 @@
   },
   {
     "year": 2026,
-    "type": "Journal article",
-    "title": "Integrated EEG acquisition and modeling system for neurofunctional biomarkers of covert motor intent",
-    "authors": "V. Tiwari, S. Khare, S. Banakhede, P. Kushwah, R. Geddam, M. Awais, M. A. Khan, H. Ghayvat, G. Muhammad, N. Xin",
-    "venue": "Sensing and Bio-Sensing Research, vol. 52, art. 100982, Jun. 2026",
-    "doi": "https://doi.org/10.1016/j.sbsr.2026.100982",
-    "code": ""
-  },
-  {
-    "year": 2026,
     "type": "Book chapter",
     "title": "Exploring explainable AI in medical image segmentation: a case study on skin disease detection",
     "authors": "S. Banakhede, V. Tiwari, V. Kumar, U. Mahor",
